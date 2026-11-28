@@ -28,6 +28,7 @@
   <img src="https://img.shields.io/badge/COLOR_MODES-7C4DFF?style=for-the-badge">
   <img src="https://img.shields.io/badge/RANGE-FF00D4?style=for-the-badge">
 </p>
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/9149c494-015a-4047-a850-f66a6b744db2" />
 
 <h2 align="center">✦ WALLS STOP HIDING ✦</h2>
 
